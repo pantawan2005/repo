@@ -1,0 +1,234 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  font-family: Arial, sans-serif;
+}
+
+.login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.login-box input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-box button {
+  padding: 10px 20px;
+  border: none;
+  background: #ff7675;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #d63031;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: rgb(0, 0, 0);   /* เดิมเป็น pink → เปลี่ยนเป็น black */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+.greeting {
+  font-size: 23px;
+  text-align: center;
+  color: #ffffff !important;
+  line-height: 1.6;
+
+  /* Glow สีทอง */
+  text-shadow: 
+    0 0 5px #FFD700,
+    0 0 10px #FFD700,
+    0 0 20px #FFA500,
+    0 0 40px #FFA500,
+    0 0 80px #FF8C00;
+
+  margin-bottom: 2cm; /* เว้นห่างจากเค้ก 6 เซนติเมตร */
+}
+/* เค้ก */
+.cake {
+  position: relative;
+  width: 250px;
+  margin-top: 40px; /* ลดลงมาให้ห่างจากข้อความ */
+}
+
+h1.en {
+  font-size: 2.3em;
+  color: #cc0033;
+  text-shadow: 2px 2px 5px #fff;
+  margin-bottom: 10px;
+  animation: bounce 2s infinite;
+}
+
+h2.th {
+  font-size: 1.5em;
+  color: #333;
+  margin-bottom: 40px;
+  font-family: "Prompt", "Tahoma", sans-serif;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.cake {
+  position: relative;
+  width: 220px;
+  margin-top: 40px; /* เดิม 20px → เลื่อนลงอีกนิด */
+}
+.candle {
+  position: absolute;
+  top: -60px;
+  width: 18px;
+  height: 55px;
+  background: #fff;
+  border-radius: 5px;
+}
+
+.candle-left {
+  left: calc(50% - 60px); /* ซ้ายจากกลาง ~3cm */
+  transform: translateX(-50%);
+}
+
+.candle-center {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.candle-right {
+  left: calc(50% + 60px); /* ขวาจากกลาง ~3cm */
+  transform: translateX(-50%);
+}
+
+.flame {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 35px;
+  background: radial-gradient(circle, yellow 40%, orange 70%, transparent 80%);
+  border-radius: 50%;
+  animation: flicker 0.2s infinite;
+}
+
+.cake-top {
+  width: 220px;
+  height: 30px;
+  background: linear-gradient(135deg, #ffd700, #fffacd);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.cake-body {
+  width: 220px;
+  height: 140px;
+  background: #8b4513; /* สีนมสดช็อกโกแลต */
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  position: relative;
+  box-shadow: inset 0 -5px 10px rgba(0,0,0,0.2);
+  margin-top: -5px;
+}
+.candle {
+  position: absolute;
+  top: -60px;
+  width: 18px;
+  height: 55px;
+  background: #fff;
+  border-radius: 5px;
+}
+
+.candle-left {
+  left: calc(50% - 60px); /* ซ้ายจากกลาง ~3cm */
+  transform: translateX(-50%);
+}
+
+.candle-center {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.candle-right {
+  left: calc(50% + 60px); /* ขวาจากกลาง ~3cm */
+  transform: translateX(-50%);
+}
+/* 🔥 เปลวไฟ (glow) */
+.flame {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 35px;
+  background: radial-gradient(circle, #ffec85 40%, #ffb347 70%, transparent 80%);
+  border-radius: 50%;
+  animation: flicker 0.2s infinite;
+  box-shadow: 0 0 25px 10px rgba(255, 223, 100, 0.6); /* glow รอบเปลวไฟ */
+}
+
+/* ✨ เพิ่ม animation ให้ glow กระพริบเบา ๆ */
+@keyframes flicker {
+  0%   { transform: translateX(-50%) scale(1);   opacity: 1; box-shadow: 0 0 25px 10px rgba(255, 223, 100, 0.6);}
+  50%  { transform: translateX(-50%) scale(1.1); opacity: 0.85; box-shadow: 0 0 35px 15px rgba(255, 200, 50, 0.8);}
+  100% { transform: translateX(-50%) scale(1);   opacity: 1; box-shadow: 0 0 25px 10px rgba(255, 223, 100, 0.6);}
+}
+.cake-tray {
+  position: absolute;
+  bottom: -35px;              /* ให้ถาดอยู่ใต้เค้ก */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 25px;
+  background: linear-gradient(to bottom, #d9d9d9, #b3b3b3); /* ไล่สีเงิน */
+  border-radius: 12px;
+  box-shadow: inset 0 2px 5px rgba(255,255,255,0.8), /* ไฮไลท์ */
+              inset 0 -3px 8px rgba(0,0,0,0.2),      
+              0 5px 15px rgba(0,0,0,0.4);            /* เงาตกกระทบ */
+}
+
+/* ลูกกวาด/คัพเค้กโปรย */
+.candy {
+  position: absolute;
+  top: -50px;
+  font-size: 1.5em;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(110vh); opacity: 0.8; }
+}

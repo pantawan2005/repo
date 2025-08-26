@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy 20th Birthday!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<head>
+  <meta charset="utf-8">
+  <title>Birthday Cake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="greeting">
+    <h3 class="en">☆*: .｡. o(≧▽≦)o .｡.:*☆</h3>
+    <h3 class="en">💕Happy 20th Birthday! Love you, from Ta-wan, your sweetest sweetheart💕</h3>
+    <h3 class="th">🎂สุขสันต์วันเกิดครบรอบ 20 ปีนะ รักนะ จากตะวัน แฟนที่น่ารักที่สุด🎂</h3>
+  </div>
+   <div class="cake">
+   <div class="cake-top"></div>
+   <div class="cake-body">
+    <!-- เทียนทั้งหมด -->
+    <div class="candle candle-left"><div class="flame" id="flame1"></div></div>
+    <div class="candle candle-center"><div class="flame" id="flame2"></div></div>
+    <div class="candle candle-right"><div class="flame" id="flame3"></div></div>
+  </div>
+
+  <!-- ✅ ถาดรองเค้ก ต้องมี -->
+  <div class="cake-tray"></div>
+</div>
+
+  <!-- เพลง Happy Birthday -->
+  <audio id="song" autoplay>
+    <source src="happy-birthday.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- confetti library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
